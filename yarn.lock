@@ -62,10 +62,10 @@
     minimatch "^3.1.2"
     strip-json-comments "^3.1.1"
 
-"@etalab/decoupage-administratif@^6.0.0":
-  version "6.0.0"
-  resolved "https://registry.yarnpkg.com/@etalab/decoupage-administratif/-/decoupage-administratif-6.0.0.tgz#0330556cf07e21fff21111e5775a316ec18b9636"
-  integrity sha512-XavYsFlbcM/prKr8hNHPKER94IHw/dsxNM4nxjWMYk6PLFACpEedvn/7wK8Baozm0dCYhWWcf+7bcWpA5pmCaQ==
+"@etalab/decoupage-administratif@^6.1.0":
+  version "6.1.0"
+  resolved "https://registry.yarnpkg.com/@etalab/decoupage-administratif/-/decoupage-administratif-6.1.0.tgz#071c7308606b12ceba03872ae7d2f0fb388c8f06"
+  integrity sha512-GtHDV+XO7v0NUfc4p8jKu/w9BM1G3Xs6Z6GKE/axZryawwpS0hziHGbE505azLcqjYcSXsL+dRNuKmTnuICeCQ==
 
 "@etalab/edigeo-parser@^1.1.0":
   version "1.1.0"
